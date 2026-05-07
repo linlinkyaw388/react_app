@@ -1,0 +1,8 @@
+{
+    "rewriters": [
+        {
+            "sources" : "/(.*)",
+            "destination" : "/index.html"
+        }
+    ]
+}
